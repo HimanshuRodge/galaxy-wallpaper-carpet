@@ -14,7 +14,7 @@ if (menuToggle && navLinks) {
   });
 }
 
-// Gallery Filtering (index.html)
+// Gallery Filtering
 const filterButtons = document.querySelectorAll('.filter-btn[data-filter]');
 const galleryItems = document.querySelectorAll('.gallery-item');
 
