@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Galaxy Wallpaper & Carpet | Mankapur Ring Rd, Nagpur</title>
-  <link rel="stylesheet" href="style.css?v=6" />
+  <link rel="stylesheet" href="style.css?v=8" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -19,6 +19,7 @@
       <nav id="navLinks">
         <a href="#home">Home</a>
         <a href="#services">Products</a>
+        <a href="#videos">Videos</a>
         <a href="#gallery">Gallery</a>
         <a href="#about">About</a>
         <a href="#contact" class="nav-btn">Contact Us</a>
@@ -90,8 +91,34 @@
     </div>
   </section>
 
+  <!-- Live Videos Section -->
+  <section id="videos" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Live Work & Showroom Videos</h2>
+        <p>Dekhein hamare latest installations aur interior design clips</p>
+      </div>
+      <div class="video-grid">
+        <div class="video-card">
+          <video autoplay muted loop playsinline controls preload="metadata" poster="3.jpeg">
+            <source src="video1.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          <div class="gallery-caption">3D Customized Wallpaper Transformation</div>
+        </div>
+        <div class="video-card">
+          <video autoplay muted loop playsinline controls preload="metadata" poster="1.jpeg">
+            <source src="video2.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          <div class="gallery-caption">PVC Panels & Showroom Display Tour</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Gallery Section -->
-  <section id="gallery" class="section section-alt">
+  <section id="gallery" class="section">
     <div class="container">
       <div class="section-header">
         <h2>Shop & Interior Gallery</h2>
@@ -122,12 +149,16 @@
           <img src="4.jpeg" alt="Galaxy Wallpaper & Carpet Storefront" />
           <div class="gallery-caption">Galaxy Wallpaper & Carpet Storefront</div>
         </div>
+        <div class="gallery-item" data-category="exterior">
+          <img src="5.jpeg" alt="Galaxy Wallpaper & Carpet Front View" />
+          <div class="gallery-caption">Showroom Front Signage View</div>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- About Section -->
-  <section id="about" class="section">
+  <section id="about" class="section section-alt">
     <div class="container about-grid">
       <div class="about-image">
         <img src="2.jpeg" alt="Inside Galaxy Wallpaper & Carpet" />
@@ -148,7 +179,7 @@
   </section>
 
   <!-- Contact Section -->
-  <section id="contact" class="section section-alt">
+  <section id="contact" class="section">
     <div class="container">
       <div class="section-header">
         <h2>Contact & Visit Us</h2>
@@ -207,6 +238,6 @@
     WhatsApp
   </a>
 
-  <script src="script.js?v=6"></script>
+  <script src="script.js?v=8"></script>
 </body>
 </html>
