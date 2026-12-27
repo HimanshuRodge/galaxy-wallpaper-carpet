@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Our Work | Galaxy Wallpaper & Carpet</title>
-  <link rel="stylesheet" href="style.css?v=6" />
+  <link rel="stylesheet" href="style.css?v=8" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -29,7 +29,7 @@
       <a href="index.html#services" class="back-link">← Back to Products & Services</a>
       <h1 id="workTitle">Our Demo & Previous Work</h1>
       <p id="workSubtitle" style="color:var(--muted); margin-top:0.5rem;">
-        Real installations and designs from Galaxy Wallpaper & Carpet, Nagpur
+        Real installations and live work videos from Galaxy Wallpaper & Carpet, Nagpur
       </p>
 
       <!-- Category Switcher -->
@@ -44,7 +44,7 @@
     </div>
   </section>
 
-  <!-- Work Gallery -->
+  <!-- Work Gallery (Photos + Live Videos) -->
   <section class="section">
     <div class="container">
       <div id="workGrid" class="gallery-grid"></div>
@@ -70,31 +70,34 @@
     WhatsApp
   </a>
 
-  <script src="script.js?v=6"></script>
+  <script src="script.js?v=8"></script>
   <script>
     const workData = {
       'wallpaper': {
         title: 'Wallpaper Designs & Work',
         subtitle: 'Modern, textured, geometric, and classic wallpaper installations',
         items: [
-          { img: '1.jpeg', caption: 'Wallpaper Rolls Collection at Showroom' },
-          { img: '2.jpeg', caption: 'Showroom Display Wall & Catalogues' }
+          { type: 'video', src: 'video2.mp4', poster: '1.jpeg', caption: 'Live Wallpaper Showroom Tour' },
+          { type: 'image', img: '1.jpeg', caption: 'Wallpaper Rolls Collection at Showroom' },
+          { type: 'image', img: '2.jpeg', caption: 'Showroom Display Wall & Catalogues' }
         ]
       },
       'pvc-panels': {
         title: 'PVC Panels Work',
         subtitle: 'Waterproof fluted and flat PVC wall & ceiling panels',
         items: [
-          { img: '1.jpeg', caption: 'Fluted & Marble-Finish PVC Panels Display' },
-          { img: '2.jpeg', caption: 'PVC Ceiling & Wall Panel Samples' }
+          { type: 'video', src: 'video2.mp4', poster: '1.jpeg', caption: 'Live PVC Panels Display Video' },
+          { type: 'image', img: '1.jpeg', caption: 'Fluted & Marble-Finish PVC Panels Display' },
+          { type: 'image', img: '2.jpeg', caption: 'PVC Ceiling & Wall Panel Samples' }
         ]
       },
       'customized-wallpaper': {
         title: 'Customized 3D Wallpaper',
         subtitle: 'Custom-sized 3D floral, nature, and theme wall murals',
         items: [
-          { img: '3.jpeg', caption: '3D Floral Customized Wall Mural' },
-          { img: '2.jpeg', caption: 'Full Wall Mural Showroom Installation' }
+          { type: 'video', src: 'video1.mp4', poster: '3.jpeg', caption: '3D Customized Wallpaper Live Video' },
+          { type: 'image', img: '3.jpeg', caption: '3D Floral Customized Wall Mural' },
+          { type: 'image', img: '2.jpeg', caption: 'Full Wall Mural Showroom Installation' }
         ]
       },
       'carpet': {
@@ -134,9 +137,9 @@
     if (data.items.length === 0) {
       grid.innerHTML = `
         <div class="empty-work">
-          <h3>Photos Coming Soon</h3>
+          <h3>Photos & Videos Coming Soon</h3>
           <p style="color:var(--muted); margin:0.6rem 0 1.2rem;">
-            Is category ke latest designs dekhne ke liye humein WhatsApp karein.
+            Is category ke latest designs aur videos dekhne ke liye humein WhatsApp karein.
           </p>
           <a href="https://wa.me/919372387225?text=Hello%2C%20please%20share%20photos%20of%20${encodeURIComponent(data.title)}" target="_blank" class="btn btn-whatsapp">
             Request Photos on WhatsApp
@@ -146,16 +149,27 @@
     } else {
       data.items.forEach(item => {
         const card = document.createElement('div');
-        card.className = 'gallery-item';
-        card.innerHTML = `
-          <img src="${item.img}" alt="${item.caption}" />
-          <div class="gallery-caption">${item.caption}</div>
-        `;
-        card.addEventListener('click', () => {
-          lightboxImgEl.src = item.img;
-          lightboxCaptionEl.textContent = item.caption;
-          lightboxEl.style.display = 'flex';
-        });
+        card.className = item.type === 'video' ? 'video-card' : 'gallery-item';
+
+        if (item.type === 'video') {
+          card.innerHTML = `
+            <video autoplay muted loop playsinline controls preload="metadata" poster="${item.poster || '2.jpeg'}">
+              <source src="${item.src}" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <div class="gallery-caption">${item.caption}</div>
+          `;
+        } else {
+          card.innerHTML = `
+            <img src="${item.img}" alt="${item.caption}" />
+            <div class="gallery-caption">${item.caption}</div>
+          `;
+          card.addEventListener('click', () => {
+            lightboxImgEl.src = item.img;
+            lightboxCaptionEl.textContent = item.caption;
+            lightboxEl.style.display = 'flex';
+          });
+        }
         grid.appendChild(card);
       });
     }
