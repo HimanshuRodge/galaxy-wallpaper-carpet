@@ -2,354 +2,367 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Galaxy Wallpaper & Carpet | Mankapur Ring Rd, Nagpur</title>
-    <link rel="stylesheet" href="style.css?v=18" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galaxy Wallpaper & Carpet | Mankapur Ring Rd, Nagpur</title>
+  <link rel="stylesheet" href="style.css?v=20" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
 </head>
 
 <body>
 
-    <!-- Navigation -->
-    <header class="navbar">
-        <div class="container nav-content">
-            <a href="#home" class="logo">Galaxy <span>Wallpaper & Carpet</span></a>
-            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
-            <nav id="navLinks">
-                <a href="#home">Home</a>
-                <a href="#stage3d">3D Studio</a>
-                <a href="#videos">Videos</a>
-                <a href="#services">Products</a>
-                <a href="#gallery">Gallery</a>
-                <a href="#about">About</a>
-                <a href="#contact" class="nav-btn">Contact Us</a>
-            </nav>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="logo">Galaxy <span>Wallpaper & Carpet</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      <nav id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#stage3d">3D Studio</a>
+        <a href="#videos">Videos</a>
+        <a href="#services">Products</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="nav-btn">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="hero-subtitle">3D Interior Studio • New Mankapur, Nagpur</p>
+      <h1>Galaxy Wallpaper & Carpet</h1>
+      <p class="hero-desc">
+        Transform your home or office with live 3D wall murals, PVC panels, customized wallpapers, carpets, blinds, and artificial grass.
+      </p>
+      <div class="hero-buttons">
+        <a href="#stage3d" class="btn btn-primary">Launch 3D Visualizer</a>
+        <a href="https://wa.me/919372387225?text=Hello%20Galaxy%20Wallpaper%20%26%20Carpet%2C%20I%20would%20like%20to%20enquire%20about%20your%203D%20wallpapers." target="_blank" rel="noopener noreferrer" class="btn btn-outline">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive 3D Wall Visualizer -->
+  <section id="stage3d" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Interactive 3D Wall Visualizer</h2>
+        <p>Move your mouse or drag to orbit the room, inspect lighting, and switch 3D murals</p>
+      </div>
+
+      <div class="visualizer-shell" id="visualizerShell">
+        <div class="stage3d-viewport" id="stage3dViewport">
+          <div class="stage3d-spotlight" id="stage3dSpotlight"></div>
+          <div class="stage3d-room" id="stage3dRoom">
+            <div class="stage3d-frame">
+              <img id="stage3dImage" src="wall-horses.jpeg.jpeg" alt="7 Horses 3D Mural" />
+              <div class="stage3d-glare" id="stage3dGlare"></div>
+            </div>
+          </div>
         </div>
-    </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-overlay"></div>
-        <div class="container hero-content">
-            <p class="hero-subtitle">3D Interior Studio • New Mankapur, Nagpur</p>
-            <h1>Galaxy Wallpaper & Carpet</h1>
-            <p class="hero-desc">
-                Transform your home or office with live 3D wall murals, PVC panels, customized wallpapers, carpets, blinds, and artificial grass.
-            </p>
-            <div class="hero-buttons">
-                <a href="#stage3d" class="btn btn-primary">Launch 3D Visualizer</a>
-                <a href="https://wa.me/919372387225?text=Hello%20Galaxy%20Wallpaper%20%26%20Carpet%2C%20I%20would%20like%20to%20enquire%20about%20your%203D%20wallpapers." target="_blank" rel="noopener noreferrer" class="btn btn-outline">WhatsApp Us</a>
-            </div>
+        <div class="visualizer-controls" id="wallSwitcher">
+          <button type="button" class="filter-btn active" data-wall="wall-horses.jpeg.jpeg" data-fallback="3.jpeg" data-title="7 Horses 3D Mural">7 Horses 3D</button>
+          <button type="button" class="filter-btn" data-wall="wall-tree.jpeg.jpeg" data-fallback="2.jpeg" data-title="Sacred Tree & Lotus Mural">Sacred Tree</button>
+          <button type="button" class="filter-btn" data-wall="wall-floral.jpeg.jpeg" data-fallback="3.jpeg" data-title="Botanical Floral Mural">Floral Birds</button>
+          <button type="button" class="filter-btn" data-wall="wall-cranes.jpeg.jpeg" data-fallback="1.jpeg" data-title="Blossom & Cranes Mural">Cranes Mural</button>
+          <button type="button" class="filter-btn" data-wall="wall-crimson.jpeg.jpeg" data-fallback="3.jpeg" data-title="Crimson 3D Lily Mural">Crimson Lily</button>
         </div>
-    </section>
+        <p id="activeWallLabel" class="visualizer-caption">Active Design: 7 Horses 3D Mural</p>
+      </div>
+    </div>
+  </section>
 
-    <!-- Interactive 3D Wall Visualizer -->
-    <section id="stage3d" class="section section-alt">
-        <div class="container">
-            <div class="section-header">
-                <h2>Interactive 3D Wall Visualizer</h2>
-                <p>Move your mouse or drag to orbit the room, inspect lighting, and switch 3D murals</p>
-            </div>
-
-            <div class="visualizer-shell" id="visualizerShell">
-                <div class="stage3d-viewport" id="stage3dViewport">
-                    <div class="stage3d-spotlight" id="stage3dSpotlight"></div>
-                    <div class="stage3d-room" id="stage3dRoom">
-                        <div class="stage3d-frame">
-                            <img id="stage3dImage" src="wall-horses.jpeg.jpeg" alt="7 Horses 3D Mural" />
-                            <div class="stage3d-glare" id="stage3dGlare"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="visualizer-controls" id="wallSwitcher">
-                    <button type="button" class="filter-btn active" data-wall="wall-horses.jpeg.jpeg" data-fallback="3.jpeg" data-title="7 Horses 3D Mural">7 Horses 3D</button>
-                    <button type="button" class="filter-btn" data-wall="wall-tree.jpeg.jpeg" data-fallback="2.jpeg" data-title="Sacred Tree & Lotus Mural">Sacred Tree</button>
-                    <button type="button" class="filter-btn" data-wall="wall-floral.jpeg.jpeg" data-fallback="3.jpeg" data-title="Botanical Floral Mural">Floral Birds</button>
-                    <button type="button" class="filter-btn" data-wall="wall-cranes.jpeg.jpeg" data-fallback="1.jpeg" data-title="Blossom & Cranes Mural">Cranes Mural</button>
-                    <button type="button" class="filter-btn" data-wall="wall-crimson.jpeg.jpeg" data-fallback="3.jpeg" data-title="Crimson 3D Lily Mural">Crimson Lily</button>
-                </div>
-                <p id="activeWallLabel" class="visualizer-caption">Active Design: 7 Horses 3D Mural</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Live Videos Section -->
-    <section id="videos" class="section">
-        <div class="container">
-            <div class="section-header">
-                <h2>Live Work & Showroom Videos</h2>
-                <p>Dekhein hamare latest installations aur interior design clips</p>
-            </div>
-            <div class="video-grid">
-                <div class="video-card">
-                    <video class="live-video" autoplay muted loop playsinline controls preload="metadata" poster="wall-horses.jpeg.jpeg">
+  <!-- Live Videos Section -->
+  <section id="videos" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Live Work & Showroom Videos</h2>
+        <p>Dekhein hamare latest installations aur interior design clips</p>
+      </div>
+      <div class="video-grid">
+        <div class="video-card">
+          <video class="live-video" autoplay muted loop playsinline controls preload="none" poster="wall-horses.jpeg.jpeg">
             <source src="video1.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
-                    <div class="gallery-caption">3D Customized Wallpaper Transformation</div>
-                </div>
-                <div class="video-card">
-                    <video class="live-video" autoplay muted loop playsinline controls preload="metadata" poster="1.jpeg">
+          <div class="gallery-caption">3D Customized Wallpaper Transformation</div>
+        </div>
+        <div class="video-card">
+          <video class="live-video" autoplay muted loop playsinline controls preload="none" poster="1.jpeg">
             <source src="video2.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
-                    <div class="gallery-caption">PVC Panels & Showroom Display Tour</div>
-                </div>
-            </div>
+          <div class="gallery-caption">PVC Panels & Showroom Display Tour</div>
         </div>
-    </section>
-
-    <!-- Services / Products Section -->
-    <section id="services" class="section section-alt">
-        <div class="container">
-            <div class="section-header">
-                <h2>Our Products & Services</h2>
-                <p>Click any card to view demo & previous work</p>
-            </div>
-            <div class="services-grid">
-                <div class="service-card-wrap">
-                    <a href="work.html?category=wallpaper" class="service-card service-link">
-                        <div class="service-icon">🖼️</div>
-                        <h3>Wallpaper</h3>
-                        <p>Wide variety of modern, textured, geometric, and classic wallpaper rolls for every room.</p>
-                        <span class="card-cta">View Work →</span>
-                    </a>
-                    <div class="card-request-note">
-                        <small>More designs & reels available on request.</small>
-                        <a href="https://wa.me/919372387225?text=Hello%2C%20please%20share%20latest%20Wallpaper%20photos%20and%20videos." target="_blank" rel="noopener noreferrer" class="btn-request-mini">Request Photos on WhatsApp</a>
-                    </div>
-                </div>
-
-                <div class="service-card-wrap">
-                    <a href="work.html?category=pvc-panels" class="service-card service-link">
-                        <div class="service-icon">🪵</div>
-                        <h3>PVC Panels</h3>
-                        <p>Durable, waterproof, and termite-resistant fluted and flat PVC wall & ceiling panels.</p>
-                        <span class="card-cta">View Work →</span>
-                    </a>
-                    <div class="card-request-note">
-                        <small>More fluted & marble panel shades on request.</small>
-                        <a href="https://wa.me/919372387225?text=Hello%2C%20please%20share%20latest%20PVC%20Panels%20photos%20and%20videos." target="_blank" rel="noopener noreferrer" class="btn-request-mini">Request Photos on WhatsApp</a>
-                    </div>
-                </div>
-
-                <div class="service-card-wrap">
-                    <a href="work.html?category=customized-wallpaper" class="service-card service-link">
-                        <div class="service-icon">🌸</div>
-                        <h3>Customized Wallpaper</h3>
-                        <p>Stunning 3D floral, nature, and custom-sized wall murals tailored to your wall dimensions.</p>
-                        <span class="card-cta">View Work →</span>
-                    </a>
-                    <div class="card-request-note">
-                        <small>Custom wall-size 3D murals & catalogues on request.</small>
-                        <a href="https://wa.me/919372387225?text=Hello%2C%20please%20share%20latest%20Customized%203D%20Wallpaper%20photos%20and%20videos." target="_blank" rel="noopener noreferrer" class="btn-request-mini">Request Photos on WhatsApp</a>
-                    </div>
-                </div>
-
-                <a href="work.html?category=carpet" class="service-card service-link">
-                    <div class="service-icon">🧶</div>
-                    <h3>Carpet</h3>
-                    <p>Soft, stylish carpets and flooring options designed for homes, offices, and showrooms.</p>
-                    <span class="card-cta">View Work →</span>
-                </a>
-                <a href="work.html?category=blinds" class="service-card service-link">
-                    <div class="service-icon">🪟</div>
-                    <h3>Blinds</h3>
-                    <p>Elegant roller, vertical, and zebra window blinds for light control and modern privacy.</p>
-                    <span class="card-cta">View Work →</span>
-                </a>
-                <a href="work.html?category=artificial-grass" class="service-card service-link">
-                    <div class="service-icon">🌿</div>
-                    <h3>Artificial Grass</h3>
-                    <p>Low-maintenance, lush green synthetic turf ideal for balconies, terraces, and indoor decor.</p>
-                    <span class="card-cta">View Work →</span>
-                </a>
-            </div>
-
-            <div class="section-request-banner">
-                <h3>Photos & Videos Coming Soon</h3>
-                <p>Is category ke latest designs aur videos dekhne ke liye humein WhatsApp karein.</p>
-                <a href="https://wa.me/919372387225?text=Hello%20Galaxy%20Wallpaper%20%26%20Carpet%2C%20please%20share%20latest%20Products%20%26%20Services%20photos%20and%20videos." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">Request Photos on WhatsApp</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Gallery Section -->
-    <section id="gallery" class="section">
-        <div class="container">
-            <div class="section-header">
-                <h2>Shop & 3D Mural Gallery</h2>
-                <p>Click any photo to zoom in or filter by category</p>
-            </div>
-
-            <div class="filter-buttons">
-                <button type="button" class="filter-btn active" data-filter="all">All</button>
-                <button type="button" class="filter-btn" data-filter="murals">3D Murals</button>
-                <button type="button" class="filter-btn" data-filter="interior">Shop Interior</button>
-                <button type="button" class="filter-btn" data-filter="products">Panels & Wallpaper</button>
-                <button type="button" class="filter-btn" data-filter="exterior">Shop Exterior</button>
-            </div>
-
-            <div class="gallery-grid">
-                <div class="gallery-item" data-category="murals">
-                    <img src="wall-horses.jpeg.jpeg" alt="3D Seven Horses and Sun Wall Mural" />
-                    <div class="gallery-caption">3D Seven Horses & Sun Feature Wall</div>
-                </div>
-                <div class="gallery-item" data-category="murals">
-                    <img src="wall-tree.jpeg.jpeg" alt="Sacred Tree and Lotus Pond Mural" />
-                    <div class="gallery-caption">Sacred Banyan Tree & Lotus Mural</div>
-                </div>
-                <div class="gallery-item" data-category="murals">
-                    <img src="wall-floral.jpeg.jpeg" alt="Botanical Floral and Birds Wall Mural" />
-                    <div class="gallery-caption">Botanical Floral & Birds Wall Mural</div>
-                </div>
-                <div class="gallery-item" data-category="murals">
-                    <img src="wall-cranes.jpeg.jpeg" alt="Blossom Branch and Flying Cranes Mural" />
-                    <div class="gallery-caption">Pink Blossom & Flying Cranes Mural</div>
-                </div>
-                <div class="gallery-item" data-category="murals">
-                    <img src="wall-crimson.jpeg.jpeg" alt="Crimson 3D Lily and Crystal Mural" />
-                    <div class="gallery-caption">Crimson 3D Lily & Crystal Wall</div>
-                </div>
-                <div class="gallery-item" data-category="products">
-                    <img src="1.jpeg" alt="PVC Panels and Wallpaper Roll Collection" />
-                    <div class="gallery-caption">PVC Wall Panels & Wallpaper Rolls Display</div>
-                </div>
-                <div class="gallery-item" data-category="interior">
-                    <img src="2.jpeg" alt="Galaxy Wallpaper & Carpet Showroom Interior" />
-                    <div class="gallery-caption">Inside Our Showroom & Consultation Desk</div>
-                </div>
-                <div class="gallery-item" data-category="products">
-                    <img src="3.jpeg" alt="Customized 3D Floral Wallpaper" />
-                    <div class="gallery-caption">Customized 3D Floral Wall Mural & Fluted Panels</div>
-                </div>
-                <div class="gallery-item" data-category="exterior">
-                    <img src="4.jpeg" alt="Galaxy Wallpaper & Carpet Storefront" />
-                    <div class="gallery-caption">Galaxy Wallpaper & Carpet Storefront</div>
-                </div>
-            </div>
-
-            <div class="section-request-banner">
-                <h3>Photos & Videos Coming Soon</h3>
-                <p>Is category ke latest designs aur videos dekhne ke liye humein WhatsApp karein.</p>
-                <a href="https://wa.me/919372387225?text=Hello%20Galaxy%20Wallpaper%20%26%20Carpet%2C%20please%20share%20latest%203D%20Mural%20Gallery%20photos%20and%20videos." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">Request Photos on WhatsApp</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="section section-alt">
-        <div class="container about-grid">
-            <div class="about-image">
-                <img src="2.jpeg" alt="Inside Galaxy Wallpaper & Carpet" />
-            </div>
-            <div class="about-text">
-                <h2>About Galaxy Wallpaper & Carpet</h2>
-                <p>
-                    Located on Mankapur Ring Road in New Mankapur, Nagpur, <strong>Galaxy Wallpaper & Carpet</strong> helps homeowners, offices, and commercial spaces bring their interiors to life with custom-printed 3D murals, PVC panels, carpets, and
-                    blinds.
-                </p>
-                <ul class="about-highlights">
-                    <li>✔ Extensive live display of PVC Panels & Wallpaper rolls</li>
-                    <li>✔ Custom-fit 3D murals, Blinds, Carpets & Artificial Grass</li>
-                    <li>✔ Open daily from 9:30 AM to 9:30 PM</li>
-                </ul>
-                <a href="#contact" class="btn btn-primary">Visit Our Store</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-        <div class="container">
-            <div class="section-header">
-                <h2>Contact & Visit Us</h2>
-                <p>Call or message us directly for product availability, designs, and quotes</p>
-            </div>
-            <div class="contact-grid">
-                <div class="contact-card">
-                    <h3>Phone Numbers</h3>
-                    <p><a href="tel:+917350461231">+91 73504 61231</a></p>
-                    <p><a href="tel:+919372387225">+91 93723 87225</a></p>
-                    <p><a href="tel:+919270087225">+91 92700 87225</a></p>
-                </div>
-                <div class="contact-card">
-                    <h3>Quick WhatsApp & Socials</h3>
-                    <p>Share your wall size or check our latest reels and showroom updates.</p>
-                    <div class="social-btn-row">
-                        <a href="https://www.instagram.com/galaxy_wallpaper_carpet?evlk=MXJjNHpkZGpwemIwbQ%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="float-instagram">Instagram</a>
-                        <a href="https://www.facebook.com/share/1AHeavuSea/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="float-facebook">Facebook</a>
-                        <a href="https://wa.me/919372387225?text=Hello%20Galaxy%20Wallpaper%20%26%20Carpet%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener noreferrer" class="btn-whatsapp">WhatsApp</a>
-                    </div>
-                </div>
-                <div class="contact-card">
-                    <h3>Showroom Address</h3>
-                    <p>Mankapur Ring Rd, New Mankapur,<br />Nagpur, Maharashtra 440030</p>
-                    <p><strong>Timings:</strong> 9:30 AM – 9:30 PM (Open Daily)</p>
-                </div>
-            </div>
-
-            <div style="margin-top: 2rem; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.08);">
-                <iframe title="Galaxy Wallpaper & Carpet Map" src="https://www.google.com/maps?q=Mankapur+Ring+Rd,+New+Mankapur,+Nagpur,+Maharashtra+440030&output=embed" width="100%" height="320" style="border:0; display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
-        </iframe>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>© <span id="year"></span> Galaxy Wallpaper & Carpet • Mankapur Ring Rd, Nagpur 440030. All Rights Reserved.</p>
-        </div>
-    </footer>
-
-    <!-- Lightbox Modal for Gallery -->
-    <div id="lightbox" class="lightbox">
-        <span id="lightboxClose" class="lightbox-close">×</span>
-        <img id="lightboxImg" src="" alt="Enlarged view" />
-        <p id="lightboxCaption"></p>
+      </div>
     </div>
+  </section>
 
-    <!-- Floating Social & WhatsApp Buttons -->
-    <div class="floating-socials" aria-label="Social and WhatsApp Links">
-        <a href="https://www.instagram.com/galaxy_wallpaper_carpet?evlk=MXJjNHpkZGpwemIwbQ%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="float-btn float-instagram" aria-label="Follow on Instagram">
+  <!-- Services / Products Section -->
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Products & Services</h2>
+        <p>Click any card to view demo & previous work</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card-wrap">
+          <a href="work.html?category=wallpaper" class="service-card service-link">
+            <div class="service-icon">🖼️</div>
+            <h3>Wallpaper</h3>
+            <p>Wide variety of modern, textured, geometric, and classic wallpaper rolls for every room.</p>
+            <span class="card-cta">View Work →</span>
+          </a>
+          <div class="card-request-note">
+            <small>More designs & reels available on request.</small>
+            <a href="https://wa.me/919372387225?text=Hello%2C%20please%20share%20latest%20Wallpaper%20photos%20and%20videos." target="_blank" rel="noopener noreferrer" class="btn-request-mini">Request Photos on WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="service-card-wrap">
+          <a href="work.html?category=pvc-panels" class="service-card service-link">
+            <div class="service-icon">🪵</div>
+            <h3>PVC Panels</h3>
+            <p>Durable, waterproof, and termite-resistant fluted and flat PVC wall & ceiling panels.</p>
+            <span class="card-cta">View Work →</span>
+          </a>
+          <div class="card-request-note">
+            <small>More fluted & marble panel shades on request.</small>
+            <a href="https://wa.me/919372387225?text=Hello%2C%20please%20share%20latest%20PVC%20Panels%20photos%20and%20videos." target="_blank" rel="noopener noreferrer" class="btn-request-mini">Request Photos on WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="service-card-wrap">
+          <a href="work.html?category=customized-wallpaper" class="service-card service-link">
+            <div class="service-icon">🌸</div>
+            <h3>Customized Wallpaper</h3>
+            <p>Stunning 3D floral, nature, and custom-sized wall murals tailored to your wall dimensions.</p>
+            <span class="card-cta">View Work →</span>
+          </a>
+          <div class="card-request-note">
+            <small>Custom wall-size 3D murals & catalogues on request.</small>
+            <a href="https://wa.me/919372387225?text=Hello%2C%20please%20share%20latest%20Customized%203D%20Wallpaper%20photos%20and%20videos." target="_blank" rel="noopener noreferrer" class="btn-request-mini">Request Photos on WhatsApp</a>
+          </div>
+        </div>
+
+        <a href="work.html?category=carpet" class="service-card service-link">
+          <div class="service-icon">🧶</div>
+          <h3>Carpet</h3>
+          <p>Soft, stylish carpets and flooring options designed for homes, offices, and showrooms.</p>
+          <span class="card-cta">View Work →</span>
+        </a>
+        <a href="work.html?category=blinds" class="service-card service-link">
+          <div class="service-icon">🪟</div>
+          <h3>Blinds</h3>
+          <p>Elegant roller, vertical, and zebra window blinds for light control and modern privacy.</p>
+          <span class="card-cta">View Work →</span>
+        </a>
+        <a href="work.html?category=artificial-grass" class="service-card service-link">
+          <div class="service-icon">🌿</div>
+          <h3>Artificial Grass</h3>
+          <p>Low-maintenance, lush green synthetic turf ideal for balconies, terraces, and indoor decor.</p>
+          <span class="card-cta">View Work →</span>
+        </a>
+      </div>
+
+      <div class="section-request-banner">
+        <h3>Photos & Videos Coming Soon</h3>
+        <p>Is category ke latest designs aur videos dekhne ke liye humein WhatsApp karein.</p>
+        <a href="https://wa.me/919372387225?text=Hello%20Galaxy%20Wallpaper%20%26%20Carpet%2C%20please%20share%20latest%20Products%20%26%20Services%20photos%20and%20videos." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">Request Photos on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Shop & 3D Mural Gallery</h2>
+        <p>Click any photo to zoom in or filter by category</p>
+      </div>
+
+      <div class="filter-buttons">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="murals">3D Murals</button>
+        <button type="button" class="filter-btn" data-filter="interior">Shop Interior</button>
+        <button type="button" class="filter-btn" data-filter="products">Panels & Wallpaper</button>
+        <button type="button" class="filter-btn" data-filter="exterior">Shop Exterior</button>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item" data-category="murals">
+          <img src="wall-horses.jpeg.jpeg" alt="3D Seven Horses and Sun Wall Mural" />
+          <div class="gallery-caption">3D Seven Horses & Sun Feature Wall</div>
+        </div>
+        <div class="gallery-item" data-category="murals">
+          <img src="wall-tree.jpeg.jpeg" alt="Sacred Tree and Lotus Pond Mural" />
+          <div class="gallery-caption">Sacred Banyan Tree & Lotus Mural</div>
+        </div>
+        <div class="gallery-item" data-category="murals">
+          <img src="wall-floral.jpeg.jpeg" alt="Botanical Floral and Birds Wall Mural" />
+          <div class="gallery-caption">Botanical Floral & Birds Wall Mural</div>
+        </div>
+        <div class="gallery-item" data-category="murals">
+          <img src="wall-cranes.jpeg.jpeg" alt="Blossom Branch and Flying Cranes Mural" />
+          <div class="gallery-caption">Pink Blossom & Flying Cranes Mural</div>
+        </div>
+        <div class="gallery-item" data-category="murals">
+          <img src="wall-crimson.jpeg.jpeg" alt="Crimson 3D Lily and Crystal Mural" />
+          <div class="gallery-caption">Crimson 3D Lily & Crystal Wall</div>
+        </div>
+        <div class="gallery-item" data-category="products">
+          <img src="1.jpeg" alt="PVC Panels and Wallpaper Roll Collection" />
+          <div class="gallery-caption">PVC Wall Panels & Wallpaper Rolls Display</div>
+        </div>
+        <div class="gallery-item" data-category="interior">
+          <img src="2.jpeg" alt="Galaxy Wallpaper & Carpet Showroom Interior" />
+          <div class="gallery-caption">Inside Our Showroom & Consultation Desk</div>
+        </div>
+        <div class="gallery-item" data-category="products">
+          <img src="3.jpeg" alt="Customized 3D Floral Wallpaper" />
+          <div class="gallery-caption">Customized 3D Floral Wall Mural & Fluted Panels</div>
+        </div>
+        <div class="gallery-item" data-category="exterior">
+          <img src="4.jpeg" alt="Galaxy Wallpaper & Carpet Storefront" />
+          <div class="gallery-caption">Galaxy Wallpaper & Carpet Storefront</div>
+        </div>
+      </div>
+
+      <div class="section-request-banner">
+        <h3>Photos & Videos Coming Soon</h3>
+        <p>Is category ke latest designs aur videos dekhne ke liye humein WhatsApp karein.</p>
+        <a href="https://wa.me/919372387225?text=Hello%20Galaxy%20Wallpaper%20%26%20Carpet%2C%20please%20share%20latest%203D%20Mural%20Gallery%20photos%20and%20videos." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">Request Photos on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section section-alt">
+    <div class="container about-grid">
+      <div class="about-image">
+        <img src="2.jpeg" alt="Inside Galaxy Wallpaper & Carpet" />
+      </div>
+      <div class="about-text">
+        <h2>About Galaxy Wallpaper & Carpet</h2>
+        <p>
+          Located on Mankapur Ring Road in New Mankapur, Nagpur, <strong>Galaxy Wallpaper & Carpet</strong> helps homeowners, offices, and commercial spaces bring their interiors to life with custom-printed 3D murals, PVC panels, carpets, and blinds.
+        </p>
+        <ul class="about-highlights">
+          <li>✔ Extensive live display of PVC Panels & Wallpaper rolls</li>
+          <li>✔ Custom-fit 3D murals, Blinds, Carpets & Artificial Grass</li>
+          <li>✔ Open daily from 9:30 AM to 9:30 PM</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Visit Our Store</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Contact & Visit Us</h2>
+        <p>Call or message us directly for product availability, designs, and quotes</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Phone Numbers</h3>
+          <p><a href="tel:+917350461231">+91 73504 61231</a></p>
+          <p><a href="tel:+919372387225">+91 93723 87225</a></p>
+          <p><a href="tel:+919270087225">+91 92700 87225</a></p>
+        </div>
+        <div class="contact-card">
+          <h3>Quick WhatsApp & Socials</h3>
+          <p>Share your wall size or check our latest reels and showroom updates.</p>
+          <div class="social-btn-row">
+            <a href="https://www.instagram.com/galaxy_wallpaper_carpet?evlk=MXJjNHpkZGpwemIwbQ%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="float-instagram">Instagram</a>
+            <a href="https://www.facebook.com/share/1AHeavuSea/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="float-facebook">Facebook</a>
+            <a href="https://wa.me/919372387225?text=Hello%20Galaxy%20Wallpaper%20%26%20Carpet%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener noreferrer" class="btn-whatsapp">WhatsApp</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3>Showroom Address</h3>
+          <p>Mankapur Ring Rd, New Mankapur,<br />Nagpur, Maharashtra 440030</p>
+          <p><strong>Timings:</strong> 9:30 AM – 9:30 PM (Open Daily)</p>
+        </div>
+      </div>
+
+      <div style="margin-top: 2rem; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.08);">
+        <iframe
+          title="Galaxy Wallpaper & Carpet Map"
+          src="https://www.google.com/maps?q=Mankapur+Ring+Rd,+New+Mankapur,+Nagpur,+Maharashtra+440030&output=embed"
+          width="100%"
+          height="320"
+          style="border:0; display:block;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Galaxy Wallpaper & Carpet • Mankapur Ring Rd, Nagpur 440030. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Gallery -->
+  <div id="lightbox" class="lightbox">
+    <span id="lightboxClose" class="lightbox-close">×</span>
+    <img id="lightboxImg" src="" alt="Enlarged view" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <!-- Floating Social & WhatsApp Buttons -->
+  <div class="floating-socials" aria-label="Social and WhatsApp Links">
+    <a href="https://www.instagram.com/galaxy_wallpaper_carpet?evlk=MXJjNHpkZGpwemIwbQ%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="float-btn float-instagram" aria-label="Follow on Instagram">
       Instagram
     </a>
-        <a href="https://www.facebook.com/share/1AHeavuSea/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="float-btn float-facebook" aria-label="Follow on Facebook">
+    <a href="https://www.facebook.com/share/1AHeavuSea/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="float-btn float-facebook" aria-label="Follow on Facebook">
       Facebook
     </a>
-        <a href="https://wa.me/919372387225" target="_blank" rel="noopener noreferrer" class="float-btn float-whatsapp" aria-label="Chat on WhatsApp">
+    <a href="https://wa.me/919372387225" target="_blank" rel="noopener noreferrer" class="float-btn float-whatsapp" aria-label="Chat on WhatsApp">
       WhatsApp
     </a>
-    </div>
+  </div>
 
-    <script src="script.js?v=18"></script>
-    <script src="three-stage.js?v=18"></script>
-    <script>
-        document.querySelectorAll('video.live-video').forEach((vid) => {
-            const src = vid.querySelector('source');
-            const tryPlay = () => vid.play().catch(() => {});
-            vid.addEventListener('canplay', tryPlay, {
-                once: true
-            });
-            if (src) {
-                src.addEventListener('error', () => {
-                    if (vid.parentElement.querySelector('.video-error-note')) return;
-                    const note = document.createElement('p');
-                    note.className = 'video-error-note';
-                    note.style.cssText = 'padding:0.75rem 1rem;color:#8c5a2b;font-size:0.85rem;';
-                    note.textContent = 'Video failed to load. Check that video1.mp4 / video2.mp4 are H.264 MP4 files at repo root.';
-                    vid.parentElement.appendChild(note);
-                }, {
-                    once: true
-                });
-            }
-        });
-    </script>
+  <script src="script.js?v=20"></script>
+  <script src="three-stage.js?v=20"></script>
+  <script>
+    if ('scrollRestoration' in history) {
+      history.scrollRestoration = 'manual';
+    }
+    const lockTopIfNoHash = () => {
+      if (!window.location.hash) {
+        window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+      }
+    };
+    lockTopIfNoHash();
+    window.addEventListener('DOMContentLoaded', lockTopIfNoHash);
+    window.addEventListener('load', () => setTimeout(lockTopIfNoHash, 60));
+
+    document.querySelectorAll('video.live-video').forEach((vid) => {
+      const src = vid.querySelector('source');
+      if (src) {
+        src.addEventListener('error', () => {
+          if (vid.parentElement.querySelector('.video-error-note')) return;
+          const note = document.createElement('p');
+          note.className = 'video-error-note';
+          note.style.cssText = 'padding:0.75rem 1rem;color:#8c5a2b;font-size:0.85rem;';
+          note.textContent = 'New showroom video uploading soon. Request latest reels on WhatsApp.';
+          vid.parentElement.appendChild(note);
+        }, { once: true });
+      }
+    });
+  </script>
 </body>
 
 </html>
